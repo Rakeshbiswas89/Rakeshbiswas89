@@ -11,7 +11,6 @@ I build practical machine-learning projects and evaluate them honestly, includin
 
 - **Bachelor's thesis: 3D lung nodule classification in CT scans.** 3D ResNet-18 (PyTorch, MONAI) trained from random initialisation on LUNA16 patches; stratified 5-fold CV (ROC-AUC 0.923), custom Grad-CAM and failure analysis.
 - **[knee-xray-unet](https://github.com/Rakeshbiswas89/knee-xray-unet):** tibia segmentation in knee X-rays with a U-Net in PyTorch (Dice score evaluation, saved masks and overlays).
-- **Django chatbot:** chatbot web application deployed on Railway.
 - **Semantic search over a text collection:** sentence-transformers embeddings stored in ChromaDB (LangChain).
 - **Taxi fare prediction pipeline:** SQL and PySpark data pipeline for a regression task.
 - **Raksa360 (internship):** frontend in Next.js, React and MUI for an OpenAI-powered roof visualization feature in a construction ERP, in a team of three.
